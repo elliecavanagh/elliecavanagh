@@ -1,10 +1,10 @@
 # Hi, I'm Lynn Cavanagh!
 
-I'm a full stack developer passionate about creating web and mobile applications.
+I'm a software engineer looking to develop more skills and create more projects!
 
-Currently I'm learning **React** and **React Native** , **C#** , and **TypeScript**.
+Currently I'm learning **Java**, **JavaScript** and **web Development**.
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/ellie-lynne-cavanagh/)
+Connect with me on [LinkedIn](https://www.linkedin.com/in/ellie-lynne-cavanagh/)!
 
 <!--
 **elliecavanagh/elliecavanagh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
